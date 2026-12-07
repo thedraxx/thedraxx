@@ -23,7 +23,7 @@ I build end-to-end web applications, from Angular and React frontends to .NET an
 - ⚛️ Side projects: **React**, **React Native** and **Next.js**
 - 🎮 Outside of code: video games and content creation
 - 💬 Ask me about **Angular, .NET, React and fullstack architecture**
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/cerranofrancisco/)
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/iscodev/)
 
 <br clear="right"/>
 
