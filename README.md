@@ -57,10 +57,3 @@ I build end-to-end web applications, from Angular and React frontends to .NET an
 | 🛵 [**Rappi Challenge**](https://github.com/thedraxx/Rappi-Challenge-ReactNative) | Fullstack delivery app built as a technical challenge, with its own REST API and database | React Native · TypeScript · Node.js · Express · MongoDB |
 | 🛒 [**MercadoLibre Challenge**](https://github.com/thedraxx/Prueba-tecnica-frontend-de-MercadoLibre) | MercadoLibre frontend technical test: product search, results list and product detail pages | Next.js (App Router) · TypeScript · Tailwind CSS |
 | 🌤️ [**Weather App**](https://github.com/thedraxx/Weather-App) | Mobile weather app with tab navigation and locally saved data | React Native · TypeScript · Axios · styled-components |
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=thedraxx&show_icons=true&hide_border=true&theme=transparent" alt="Frank's GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thedraxx&layout=compact&hide_border=true&theme=transparent" alt="Top languages"/>
-</p>
