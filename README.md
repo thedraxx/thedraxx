@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://frank.dev.ar"><img src="https://img.shields.io/badge/Portfolio-frank.dev.ar-0A0A0A?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/cerranofrancisco/"><img src="https://img.shields.io/badge/LinkedIn-cerranofrancisco-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/iscodev/"><img src="https://img.shields.io/badge/LinkedIn-iscodev-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
 ---
