@@ -10,10 +10,6 @@
   <a href="https://www.linkedin.com/in/iscodev/"><img src="https://img.shields.io/badge/LinkedIn-iscodev-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
----
-
-<img align="right" alt="Frank" src="https://user-images.githubusercontent.com/55867157/215115423-0c03d07a-5d81-478d-8efb-05924bcc674c.jpg" width="180" />
-
 ### About me
 
 I build end-to-end web applications, from Angular and React frontends to .NET and Python backends, with a focus on clean architecture, performance and maintainable code.
